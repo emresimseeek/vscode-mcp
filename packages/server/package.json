@@ -24,7 +24,7 @@
     "watch:types": "tsc --noEmit -p tsconfig.json --watch"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@vscode-mcp/protocol": "workspace:*",
     "vscode-jsonrpc": "10.0.2",
     "zod": "4.6.7"
